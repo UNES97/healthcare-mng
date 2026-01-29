@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans text-base text-primary-900 bg-primary-50;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold;
+  }
+
+  h1 {
+    @apply text-3xl;
+  }
+
+  h2 {
+    @apply text-2xl;
+  }
+
+  h3 {
+    @apply text-xl;
+  }
+
+  h4 {
+    @apply text-lg;
+  }
+}
+
+@layer components {
+  /* Card component */
+  .card {
+    @apply bg-white rounded border border-primary-200 shadow-subtle;
+  }
+
+  /* Primary button */
+  .btn-primary {
+    @apply px-4 py-2 bg-primary-600 text-white rounded hover:bg-primary-700
+           focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2
+           transition-colors duration-200 font-medium;
+  }
+
+  /* Secondary button */
+  .btn-secondary {
+    @apply px-4 py-2 bg-white text-primary-700 border border-primary-300 rounded
+           hover:bg-primary-50 focus:outline-none focus:ring-2 focus:ring-primary-500
+           focus:ring-offset-2 transition-colors duration-200 font-medium;
+  }
+
+  /* Danger button */
+  .btn-danger {
+    @apply px-4 py-2 bg-danger-600 text-white rounded hover:bg-danger-700
+           focus:outline-none focus:ring-2 focus:ring-danger-500 focus:ring-offset-2
+           transition-colors duration-200 font-medium;
+  }
+
+  /* Input field */
+  .input-field {
+    @apply w-full px-3 py-2 border border-primary-300 rounded
+           focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent
+           text-primary-900 placeholder-primary-400 bg-white;
+  }
+
+  /* Label */
+  .input-label {
+    @apply block mb-1 text-sm font-medium text-primary-700;
+  }
+
+  /* Badge base */
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  /* Status badges */
+  .badge-success {
+    @apply badge bg-success-100 text-success-700;
+  }
+
+  .badge-danger {
+    @apply badge bg-danger-100 text-danger-700;
+  }
+
+  .badge-warning {
+    @apply badge bg-warning-100 text-warning-700;
+  }
+
+  .badge-primary {
+    @apply badge bg-primary-100 text-primary-700;
+  }
+}

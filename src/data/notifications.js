@@ -1,0 +1,122 @@
+export const notifications = [
+  {
+    id: 'n1',
+    type: 'appointment',
+    priority: 'high',
+    title: 'Upcoming Appointment Tomorrow',
+    message: 'You have an appointment with Dr. Emily Chen tomorrow at 9:00 AM',
+    timestamp: '2026-02-02T15:30:00Z',
+    read: false,
+    actionUrl: '/calendar',
+    actionLabel: 'View Calendar',
+    relatedId: 'a1'
+  },
+  {
+    id: 'n2',
+    type: 'reminder',
+    priority: 'medium',
+    title: 'Appointment Confirmation Needed',
+    message: 'Please confirm your appointment with Dr. Robert Thompson on Feb 10',
+    timestamp: '2026-02-01T10:00:00Z',
+    read: false,
+    actionUrl: '/calendar',
+    actionLabel: 'Confirm Appointment',
+    relatedId: 'a8'
+  },
+  {
+    id: 'n3',
+    type: 'system',
+    priority: 'low',
+    title: 'Schedule Update',
+    message: 'Dr. Maria Garcia has updated their availability for next week',
+    timestamp: '2026-01-31T14:20:00Z',
+    read: true,
+    actionUrl: '/doctors',
+    actionLabel: 'View Availability',
+    relatedId: 'd3'
+  },
+  {
+    id: 'n4',
+    type: 'appointment',
+    priority: 'high',
+    title: 'Appointment Confirmed',
+    message: 'Your appointment with Dr. David Park on Feb 5 at 10:00 AM has been confirmed',
+    timestamp: '2026-01-30T09:15:00Z',
+    read: true,
+    actionUrl: '/calendar',
+    actionLabel: 'View Details',
+    relatedId: 'a7'
+  },
+  {
+    id: 'n5',
+    type: 'reminder',
+    priority: 'medium',
+    title: 'Medical History Update',
+    message: 'Please review and update your medical history information',
+    timestamp: '2026-01-29T11:30:00Z',
+    read: true,
+    actionUrl: '/patients/p1',
+    actionLabel: 'Update Profile',
+    relatedId: 'p1'
+  },
+  {
+    id: 'n6',
+    type: 'alert',
+    priority: 'high',
+    title: 'Lab Results Available',
+    message: 'Your recent lab results are now available for review',
+    timestamp: '2026-01-28T16:45:00Z',
+    read: false,
+    actionUrl: '/patients/p4',
+    actionLabel: 'View Results',
+    relatedId: 'p4'
+  },
+  {
+    id: 'n7',
+    type: 'appointment',
+    priority: 'medium',
+    title: 'Appointment Rescheduled',
+    message: 'Your appointment has been rescheduled to Feb 11 at 2:00 PM',
+    timestamp: '2026-01-27T13:00:00Z',
+    read: true,
+    actionUrl: '/calendar',
+    actionLabel: 'View Calendar',
+    relatedId: 'a11'
+  },
+  {
+    id: 'n8',
+    type: 'system',
+    priority: 'low',
+    title: 'System Maintenance',
+    message: 'Scheduled system maintenance on Feb 15 from 2:00 AM to 4:00 AM',
+    timestamp: '2026-01-26T10:00:00Z',
+    read: true,
+    actionUrl: null,
+    actionLabel: null,
+    relatedId: null
+  },
+  {
+    id: 'n9',
+    type: 'reminder',
+    priority: 'medium',
+    title: 'Prescription Renewal Due',
+    message: 'Your prescription for Lisinopril is due for renewal',
+    timestamp: '2026-01-25T08:30:00Z',
+    read: false,
+    actionUrl: '/patients/p1',
+    actionLabel: 'Request Renewal',
+    relatedId: 'p1'
+  },
+  {
+    id: 'n10',
+    type: 'appointment',
+    priority: 'low',
+    title: 'Appointment Completed',
+    message: 'Thank you for visiting Dr. Robert Thompson. Notes have been added to your file.',
+    timestamp: '2026-01-28T15:00:00Z',
+    read: true,
+    actionUrl: '/patients/p5',
+    actionLabel: 'View Notes',
+    relatedId: 'a10'
+  }
+]
